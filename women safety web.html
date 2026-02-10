@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Women Safety Awareness</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6f9;
+    line-height:1.7;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#6a1b9a,#d81b60);
+    color:white;
+    padding:35px 20px;
+    text-align:center;
+}
+.header-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+}
+header img{
+    width:70px;
+    height:70px;
+}
+header h1{margin:0;font-size:38px;}
+header p{font-size:18px;opacity:.95}
+
+/* Section */
+section{
+    background:white;
+    margin:25px;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+h2{
+    color:#6a1b9a;
+    margin-bottom:15px;
+}
+
+/* Slider */
+.slider{
+    max-width:700px;
+    height:360px;
+    margin:20px auto;
+    overflow:hidden;
+    border-radius:14px;
+}
+.slides{
+    display:flex;
+    width:400%;
+    animation:slide 16s infinite;
+}
+.slides img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+}
+@keyframes slide{
+    0%{margin-left:0}
+    25%{margin-left:-100%}
+    50%{margin-left:-200%}
+    75%{margin-left:-300%}
+}
+
+/* Quotes */
+.quotes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+.quote{
+    background:#f3e5f5;
+    padding:20px;
+    border-left:5px solid #8e24aa;
+    border-radius:8px;
+    font-style:italic;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+.card{
+    background:#ede7f6;
+    padding:22px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* Do & Don't */
+.do-dont{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+.do, .dont{
+    padding:20px;
+    border-radius:12px;
+}
+.do{
+    background:#e8f5e9;
+    border-left:6px solid #2e7d32;
+}
+.dont{
+    background:#ffebee;
+    border-left:6px solid #c62828;
+}
+.do h3{color:#2e7d32}
+.dont h3{color:#c62828}
+.do ul, .dont ul{
+    padding-left:20px;
+}
+.do li, .dont li{
+    margin:8px 0;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    padding:12px;
+    border:1px solid #ddd;
+}
+th{background:#f3e5f5}
+
+/* Form */
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+button{
+    background:#6a1b9a;
+    color:white;
+    padding:12px 18px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{background:#4a148c}
+
+/* SOS Button */
+.floating-sos{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:red;
+    color:white;
+    padding:16px 22px;
+    font-size:22px;
+    border-radius:50%;
+    cursor:pointer;
+    box-shadow:0 6px 18px rgba(0,0,0,.35);
+    z-index:999;
+}
+
+/* Footer */
+footer{
+    background:#212121;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+/* Responsive */
+@media(max-width:700px){
+    .do-dont{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+    header h1{font-size:28px}
+    .slides img{height:250px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-content">
+<img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="Women Safety Logo">
+<h1>Women Safety Awareness</h1>
+<p>Empower • Protect • Respect • Educate</p>
+</div>
+</header>
+
+<section>
+<h2>About Women Safety</h2>
+<p>
+Women safety is a fundamental human right. A secure environment allows women to live freely,
+work confidently, and participate equally in society. Awareness, education, and strong laws
+are the pillars of a safer future.
+</p>
+<p style="margin-top:15px; color:#444;">
+<strong>महिला सुरक्षा</strong> समाज की एक अत्यंत महत्वपूर्ण आवश्यकता है। प्रत्येक महिला को
+सुरक्षित वातावरण में जीने, पढ़ने और कार्य करने का अधिकार है।
+महिला सुरक्षा के लिए जागरूकता, शिक्षा, आत्मरक्षा, कड़े कानून
+और सामाजिक सहयोग अत्यंत आवश्यक हैं। जब महिलाएं सुरक्षित होंगी,
+तभी समाज सही अर्थों में प्रगति कर सकेगा।
+</p>
+</section>
+
+<section>
+<h2>🥋 Self-Defence & Awareness</h2>
+<div class="slider">
+<div class="slides">
+<img src="https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/hindi/media/media_files/K6q6ms4dEG2ikq0kiWcR.png">
+<img src="https://i.pinimg.com/736x/c5/87/f1/c587f193f70aaf50414f5e10504cdd3f.jpg">
+<img src="https://static.mygov.in/indiancc/2021/09/mygov-10000000001219904573.png">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzhArDYgGrEDoGN3BwhW207dG9OqhSkJVWvQ&s">
+</div>
+</div>
+<p style="text-align:center">
+Self-defence is about awareness, confidence, and quick action — not violence.
+</p>
+</section>
+
+<section>
+<h2>💬 Inspiring Quotes</h2>
+<div class="quotes">
+<div class="quote">“A woman who knows her strength is unstoppable.”</div>
+<div class="quote">“Safety is not a privilege, it is a right.”</div>
+<div class="quote">“Your voice can protect you and others.”</div>
+<div class="quote">“Strong women build safe societies.”</div>
+</div>
+</section>
+
+<section>
+<h2>🚨 Emergency Contacts (India)</h2>
+<div class="cards">
+<div class="card">📞 112<br>National Emergency</div>
+<div class="card">👮 100<br>Police</div>
+<div class="card">🚑 108<br>Ambulance</div>
+<div class="card">👩‍⚖️ 181<br>Women Helpline</div>
+</div>
+</section>
+
+<section>
+<h2>✔ Do’s & ❌ Don’ts</h2>
+<div class="do-dont">
+<div class="do">
+<h3>✔ Do</h3>
+<ul>
+<li>Stay alert in public places</li>
+<li>Share travel details with family</li>
+<li>Keep emergency numbers ready</li>
+<li>Trust your instincts</li>
+</ul>
+</div>
+
+<div class="dont">
+<h3>❌ Don’t</h3>
+<ul>
+<li>Ignore warning signs</li>
+<li>Share personal details with strangers</li>
+<li>Walk alone in unsafe areas</li>
+<li>Hesitate to ask for help</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Indian Laws for Women Safety</h2>
+<table>
+<tr><th>Law</th><th>Description</th></tr>
+<tr><td>IPC 354</td><td>Assault or criminal force on women</td></tr>
+<tr><td>IPC 376</td><td>Punishment for rape</td></tr>
+<tr><td>IPC 509</td><td>Sexual harassment</td></tr>
+<tr><td>Domestic Violence Act</td><td>Protection from abuse</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Report an Incident (Demo)</h2>
+<form onsubmit="return reportAlert()">
+<input type="text" placeholder="Your Name" required>
+<input type="text" placeholder="Location" required>
+<textarea placeholder="Describe the issue" required></textarea>
+<button>Submit Report</button>
+</form>
+</section>
+
+<footer>
+<p>
+Project by <b>Neha Kumari</b><br>
+Course: BCA | 2nd Year<br>
+Women Safety Awareness Project
+</p>
+</footer>
+
+<div class="floating-sos" onclick="sosAlert()">🚨</div>
+
+<script>
+function sosAlert(){
+alert("🚨 SOS ALERT\n\n112 – Emergency\n100 – Police\n108 – Ambulance\n181 – Women Helpline");
+}
+
+function reportAlert(){
+alert("Your report has been submitted successfully (Demo).");
+return false;
+}
+</script>
+
+</body>
+</html>
