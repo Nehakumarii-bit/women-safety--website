@@ -16,5 +16,5 @@ To raise awareness about women's safety, provide accessible resources, and creat
 
 ## 💬 Contributing
 
-We welcome contributions and feedback from the community. [Add contribution guidelines]
+We welcome contributions and feedback from the community. 
 
